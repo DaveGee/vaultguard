@@ -1,5 +1,6 @@
 # vscode
 .vscode 
+.nwave/
 
 # Intellij
 *.iml
@@ -21,3 +22,5 @@ data.json
 data.json
 styles2.css
 locksidian-guard.json
+
+test-vault/
